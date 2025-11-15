@@ -1,7 +1,7 @@
 #pragma once
-#include "SmallFish.h"
-#include "GameData.h"
-#include "Physics.h"
+#include "SmallFish.hpp"
+#include "GameData.hpp"
+#include "Physics.hpp"
 #include <iostream>
 #include <cassert>
 const std::array<SmallFish::Params, static_cast<size_t>(SmallFishType::COUNT)>& SmallFish::getParamsTable() {

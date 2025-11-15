@@ -1,5 +1,5 @@
-#include "Game.h"
-#include "FreeMode.h"
+#include "Game.hpp"
+#include "FreeMode.hpp"
 #include <iostream>
 Game::Game()
     : window(sf::VideoMode(1920, 1080), "Underocean", sf::Style::Default), stateManager(window){

@@ -1,7 +1,7 @@
-#include "GameData.h"
+#include "GameData.hpp"
 #include <fstream>
 #include <iostream>
-#include "Physics.h"
+#include "Physics.hpp"
 
 template<typename Stream, typename Op>
 void GameData::processSettings(Stream& stream, Op op) {

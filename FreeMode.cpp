@@ -1,7 +1,7 @@
-#include "FreeMode.h"
+#include "FreeMode.hpp"
 #include <cassert>
-#include "GameData.h"
-#include "Random.h"
+#include "GameData.hpp"
+#include "Random.hpp"
 #include <memory>
 #define UPDATE_CHUNK
 FreeMode::FreeMode(sf::RenderWindow& contextWindow) :
